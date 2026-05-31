@@ -1,0 +1,33 @@
+body {
+  font-family: 'JetBrains Mono', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0d1117;
+  color: #c9d1d9;
+  margin: 0;
+  padding: 20px;
+}
+
+.app-container { max-width: 800px; margin: 0 auto; }
+header { text-align: center; border-bottom: 1px solid #30363d; padding-bottom: 20px; }
+h1 { color: #58a6ff; }
+.card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 20px; margin-top: 20px; }
+
+input { 
+  background: #0d1117; color: white; border: 1px solid #30363d; 
+  padding: 10px; margin-right: 10px; border-radius: 4px;
+}
+button {
+  background: #238636; color: white; border: none; padding: 10px 15px; 
+  border-radius: 4px; cursor: pointer; font-weight: bold;
+}
+button:hover { background: #2ea043; }
+
+.subject-list { list-style-type: none; padding: 0; }
+.subject-list li { padding: 8px 0; border-bottom: 1px dashed #30363d; }
+
+.submit-btn { width: 100%; margin-top: 20px; background: #1f6feb; }
+.submit-btn:hover { background: #388bfd; }
+
+.report-grid { display: flex; justify-content: space-between; margin-top: 20px; }
+.stat { display: flex; flex-direction: column; text-align: center; font-size: 1.2rem; }
+.stat strong { font-size: 2rem; color: #58a6ff; }
+.grade strong { color: #3fb950; font-size: 3rem; }

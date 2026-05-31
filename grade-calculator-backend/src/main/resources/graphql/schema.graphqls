@@ -1,0 +1,17 @@
+# The exact format of the final report we send BACK to the UI
+type AcademicReport {
+    totalMarks: Int!
+    averagePercentage: Float!
+    grade: String!
+}
+
+# The exact format of the raw data the UI sends TO us
+input MarkInput {
+    subjectName: String!
+    marksObtained: Int!
+}
+
+# The main endpoint the frontend will call
+type Query {
+    calculateGrades(marks: [MarkInput!]!): AcademicReport!
+}
